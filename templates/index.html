@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TransitBot — Smart Bus Booking</title>
+
+  <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="/static/style.css"/>
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════════════
+       HEADER / NAVBAR
+  ══════════════════════════════════════════════ -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <span class="brand-icon">⬡</span>
+      <span class="brand-name">TRANSIT<span class="brand-accent">GO</span></span>
+    </div>
+    <nav class="nav-links">
+      <a href="#">Routes</a>
+      <a href="#">Schedule</a>
+      <a href="#">Prices</a>
+      <a href="#" class="nav-cta">Book Now</a>
+    </nav>
+  </header>
+
+  <!-- ══════════════════════════════════════════════
+       HERO SECTION
+  ══════════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-badge">🚌 AI-Powered Booking</div>
+      <h1 class="hero-title">
+        Your Journey,<br/>
+        <span class="hero-title-accent">Simplified.</span>
+      </h1>
+      <p class="hero-sub">
+        Book tickets, track buses, and check fares instantly —
+        all through one smart chat interface.
+      </p>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Routes</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">200k+</span><span class="stat-label">Passengers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">99%</span><span class="stat-label">On Time</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="bus-illustration">🚌</div>
+      <div class="road-line"></div>
+      <div class="dot dot-1"></div>
+      <div class="dot dot-2"></div>
+      <div class="dot dot-3"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       CHATBOT SECTION
+  ══════════════════════════════════════════════ -->
+  <section class="chat-section" id="chatSection">
+    <div class="chat-label">💬 Chat with TransitBot</div>
+
+    <div class="chatbox" id="chatbox">
+
+      <!-- Chat header bar -->
+      <div class="chat-header">
+        <div class="chat-header-left">
+          <div class="bot-avatar">TB</div>
+          <div>
+            <div class="bot-name">TransitBot</div>
+            <div class="bot-status"><span class="status-dot"></span> Online</div>
+          </div>
+        </div>
+        <div class="chat-header-actions">
+          <button class="header-btn" id="clearBtn" title="Clear chat">✕</button>
+        </div>
+      </div>
+
+      <!-- Message display area -->
+      <div class="messages" id="messages">
+        <!-- Messages are injected here by JavaScript -->
+      </div>
+
+      <!-- Typing indicator (hidden by default) -->
+      <div class="typing-indicator" id="typingIndicator">
+        <span></span><span></span><span></span>
+      </div>
+
+      <!-- Quick-action chips -->
+      <div class="quick-actions" id="quickActions">
+        <button class="chip" data-msg="book">🎫 Book Ticket</button>
+        <button class="chip" data-msg="track">🔍 Track Bus</button>
+        <button class="chip" data-msg="price">💰 View Prices</button>
+        <button class="chip" data-msg="routes">🗺️ Routes</button>
+      </div>
+
+      <!-- Input row -->
+      <div class="input-row">
+        <input
+          type="text"
+          id="userInput"
+          class="chat-input"
+          placeholder="Type a message…"
+          autocomplete="off"
+        />
+        <button class="send-btn" id="sendBtn" aria-label="Send">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5"
+               stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </div>
+
+    </div><!-- /.chatbox -->
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       FEATURES ROW
+  ══════════════════════════════════════════════ -->
+  <section class="features">
+    <div class="feature-card">
+      <div class="feature-icon">🎫</div>
+      <h3>Instant Booking</h3>
+      <p>Reserve your seat in under 60 seconds with a unique booking code.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📡</div>
+      <h3>Live Tracking</h3>
+      <p>Know exactly where your bus is and whether it's on time or delayed.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">💸</div>
+      <h3>Best Fares</h3>
+      <p>Transparent pricing — no hidden fees. What you see is what you pay.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════ -->
+  <footer class="footer">
+    <span>© 2025 TransitGo — All rights reserved</span>
+    <span>Built with Flask &amp; SQLite</span>
+  </footer>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
